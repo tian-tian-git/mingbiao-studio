@@ -1,0 +1,42 @@
+{
+  "tag": "06_product_advice_sample01",
+  "timestamp": "2026-12-25 10:24:05",
+  "image_file": "samples/sample_01.png",
+  "method": "studio.llm_client.OpenCSGClient.generate_advice",
+  "duration_ms": 201,
+  "exception": "LLMError: OpenCSG 402: **Insufficient balance**\n\n👉 [Recharge your account](https://opencsg.com/settings/recharge-payment) to continue.",
+  "product_advice_returned": null,
+  "http_exchanges": [
+    {
+      "url": "https://opencsg.com/aigateway/v1/chat/completions",
+      "model": "deepseek-v4.1-flash-1214",
+      "request_payload": {
+        "model": "deepseek-v4.1-flash-1214",
+        "messages": [
+          {
+            "role": "user",
+            "content": "你是合规整改文案助手。确定性规则引擎已经完成判定，你不得推翻、重算或弱化任何判定。只把已确认问题翻译为可执行整改步骤，并生成发布声明与批处理顺序。只输出严格 JSON：{\"steps\":[\"...\"],\"release_statement\":\"...\",\"batch_order\":[\"...\"]}。建议显式提示语必须含 AI/人工智能与生成/合成，当前建议：人工智能生成内容。\n输入：{\"file_name\": \"sample_01.png\", \"confirmed_issues\": []}"
+          }
+        ],
+        "temperature": 0.1,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "status": 402,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-Request-Id": "7c86b84b44957755aaaab0fe7eb76b62",
+        "Date": "Fri, 25 Dec 2026 02:24:05 GMT"
+      },
+      "response_body": {
+        "error": {
+          "code": "insufficient_balance",
+          "message": "**Insufficient balance**\n\n👉 [Recharge your account](https://opencsg.com/settings/recharge-payment) to continue.",
+          "param": "",
+          "type": "insufficient_balance"
+        }
+      }
+    }
+  ]
+}

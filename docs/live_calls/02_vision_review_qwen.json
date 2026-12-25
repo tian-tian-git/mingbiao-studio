@@ -1,0 +1,18 @@
+{
+  "tag": "02_vision_review_qwen",
+  "endpoint": "https://opencsg.com/aigateway/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "timestamp": "2026-12-25 10:22:22",
+  "http_status": 402,
+  "request_id_header": "72a0e2a181e270e1cabeb7a881d5a2e9",
+  "latency_ms": 510,
+  "usage": null,
+  "response": {
+    "error": {
+      "code": "insufficient_balance",
+      "message": "**Insufficient balance**\n\n👉 [Recharge your account](https://opencsg.com/settings/recharge-payment) to continue.",
+      "param": "",
+      "type": "insufficient_balance"
+    }
+  }
+}
