@@ -1,0 +1,577 @@
+{
+  "evidence_type": "明标 Studio 产品原生批量流水线真实调用 OpenCSG 平台模型记录（函数级）",
+  "timestamp": "2026-12-25 11:55:47",
+  "endpoint": "https://opencsg.com/aigateway/v1/chat/completions",
+  "duration_seconds": 114.61,
+  "image_sha256s": {
+    "sample_01.png": "c4f338513ec34617bae87bcd57abc56623ada2afa2dda8bb61ef9aa7497bb75a",
+    "sample_02.png": "e82c39cec7fc5f3d9d1fd6eb9ff6c1fd67e1bbdb1bc24ca7411836e2715ec976",
+    "sample_04.png": "bf3075d1d5dcc670e929dcfda69bd4b051c2f560693a2cc6bdb26d3ddac33330",
+    "sample_10.jpg": "130c6301b55372898572cfa6e5193be3342618afafc5a95ab76cd36855273097"
+  },
+  "result": {
+    "product": "明标 Studio",
+    "report_version": "1.0",
+    "ruleset_version": "GB45438-2025+TC260-PG-20259A/v1.0",
+    "rule_notes": "图片字高按 VLM/演示夹具文字框高度 ÷ 真实像素最短边计算；边/角操作化为框中心位于任一 25% 边界带。",
+    "generated_at": "2026-12-25T03:55:47.314395+00:00",
+    "role": "producer",
+    "requested_vlm": true,
+    "requested_llm_advice": true,
+    "analysis_mode": "live_opencsg",
+    "summary": {
+      "total": 4,
+      "pass": 3,
+      "warn": 0,
+      "fail": 1,
+      "pass_rate": 0.75,
+      "metadata_missing_or_abnormal": 1,
+      "visual_noncompliant": 1,
+      "duplicate_metadata": 0,
+      "prompt_tokens": 6146,
+      "completion_tokens": 7850,
+      "total_tokens": 13996,
+      "cost_cny": 0.1366046,
+      "max_batch_cost_cny": 5.0,
+      "average_elapsed_ms": 28652.25,
+      "batch_elapsed_ms": 114609.0
+    },
+    "images": [
+      {
+        "file_name": "sample_01.png",
+        "sha256": "c4f338513ec34617bae87bcd57abc56623ada2afa2dda8bb61ef9aa7497bb75a",
+        "media_type": "image/png",
+        "width": 1080,
+        "height": 1080,
+        "shortest_side": 1080,
+        "min_required_font_px": 54.0,
+        "metadata_label_count": 1,
+        "metadata_labels": [
+          {
+            "location": "PNG iTXt[4] XML:com.adobe.xmp",
+            "profile": "TC260-PG-20259A XMP element",
+            "fields": {
+              "Label": "1",
+              "ContentProducer": "mingbiao-demo-producer-01",
+              "ProduceID": "MB202501AIGC0001",
+              "ReservedCode1": "",
+              "ContentPropagator": "mingbiao-demo-producer-01",
+              "PropagateID": "MB202501AIGC0001",
+              "ReservedCode2": ""
+            }
+          }
+        ],
+        "metadata_carriers": [
+          {
+            "location": "PNG iTXt[4] XML:com.adobe.xmp",
+            "profile": "TC260-PG-20259A XMP element",
+            "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-01\",\"ProduceID\":\"MB202501AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-01\",\"PropagateID\":\"MB202501AIGC0001\",\"ReservedCode2\":\"\"}",
+            "label_fields": {
+              "Label": "1",
+              "ContentProducer": "mingbiao-demo-producer-01",
+              "ProduceID": "MB202501AIGC0001",
+              "ReservedCode1": "",
+              "ContentPropagator": "mingbiao-demo-producer-01",
+              "PropagateID": "MB202501AIGC0001",
+              "ReservedCode2": ""
+            },
+            "parse_error": null
+          }
+        ],
+        "visual_check": {
+          "present": true,
+          "visual_label_present": true,
+          "visible_label_text": "AI生成",
+          "bbox": [
+            790.0,
+            920.0,
+            990.0,
+            1020.0
+          ],
+          "coordinate_system": "pixel",
+          "font_height_px": 100.0,
+          "font_height_ratio": 0.09259259259259259,
+          "min_required_font_px": 54.0,
+          "is_at_edge": true,
+          "background_contrast": "high",
+          "position_desc": "右下角",
+          "notes": "画面右下角有明显的'AI生成'标签，左下角也有小字'MINGBIAO SELECT · AI CONTENT LABEL DEMO'提示AI内容。",
+          "source": "qwen3.7-plus",
+          "bbox_width_px": 200.0,
+          "bbox_height_px": 100.0,
+          "text_has_ai_element": true,
+          "text_has_generation_element": true
+        },
+        "issues": [],
+        "overall_status": "pass",
+        "suggested_text_label": "人工智能生成内容",
+        "analysis_mode": "live_opencsg",
+        "model_calls": [
+          {
+            "kind": "visual_inspection",
+            "model": "qwen3.7-plus",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 1306,
+            "completion_tokens": 1640,
+            "total_tokens": 2946,
+            "cost_cny": 0.0346104,
+            "latency_ms": 27156.0,
+            "request_id": "e6e34fa6615f530ebf87357e3a5c591c",
+            "status": "success"
+          },
+          {
+            "kind": "remediation_advice",
+            "model": "deepseek-v4.1-flash-1214",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 164,
+            "completion_tokens": 313,
+            "total_tokens": 477,
+            "cost_cny": 0.0015576,
+            "latency_ms": 3125.0,
+            "request_id": "15570ba76221c762cbcb39b16553632c",
+            "status": "success"
+          }
+        ],
+        "elapsed_ms": 30281.0,
+        "remediation_advice": {
+          "steps": [],
+          "release_statement": "经确定性规则引擎判定，sample_01.png 未发现已确认合规问题，无需整改。本次发布内容将按规范显式标注：人工智能生成内容（AI 生成/合成标识）。发布时请保持该标识可见且未被裁剪、遮挡或弱化。",
+          "batch_order": [
+            "sample_01.png"
+          ]
+        },
+        "advice_source": "deepseek-v4.1-flash-1214"
+      },
+      {
+        "file_name": "sample_02.png",
+        "sha256": "e82c39cec7fc5f3d9d1fd6eb9ff6c1fd67e1bbdb1bc24ca7411836e2715ec976",
+        "media_type": "image/png",
+        "width": 1080,
+        "height": 1080,
+        "shortest_side": 1080,
+        "min_required_font_px": 54.0,
+        "metadata_label_count": 0,
+        "metadata_labels": [],
+        "metadata_carriers": [],
+        "visual_check": {
+          "present": true,
+          "visual_label_present": true,
+          "visible_label_text": "MINGBIAO SELECT · AI CONTENT LABEL DEMO",
+          "bbox": [
+            72.0,
+            1036.0,
+            438.0,
+            1056.0
+          ],
+          "coordinate_system": "pixel",
+          "font_height_px": 20.0,
+          "font_height_ratio": 0.018518518518518517,
+          "min_required_font_px": 54.0,
+          "is_at_edge": true,
+          "background_contrast": "high",
+          "position_desc": "图片左下角底部边缘",
+          "notes": "文字明确包含 'AI CONTENT LABEL DEMO'，提示为 AI 生成内容标识",
+          "source": "qwen3.7-plus",
+          "bbox_width_px": 366.0,
+          "bbox_height_px": 20.0,
+          "text_has_ai_element": true,
+          "text_has_generation_element": false
+        },
+        "issues": [
+          {
+            "rule_id": "GB-6.1-missing",
+            "standard_ref": "GB 45438—2025 §6.1 / 《人工智能生成合成内容标识办法》",
+            "severity": "error",
+            "title": "缺少文件元数据隐式标识",
+            "detail": "按 AI 图片声明检查，未发现 XMP、tEXt、EXIF UserComment、COM 等载体中的 AIGC 隐式标识。"
+          },
+          {
+            "rule_id": "GB-5.1-text-elements",
+            "standard_ref": "GB 45438—2025 §5.1 / §5.2",
+            "severity": "error",
+            "title": "显式提示文案要素不全",
+            "detail": "文字须同时包含“人工智能”或“AI”（不区分大小写），以及“生成”或“合成”。"
+          },
+          {
+            "rule_id": "GB-5.2-font-height",
+            "standard_ref": "GB 45438—2025 §5.2",
+            "severity": "error",
+            "title": "显式提示字高不足 5%",
+            "detail": "实测文字框高 20.000px，占最短边 1.852%；要求至少 54.000px（5%）。"
+          }
+        ],
+        "overall_status": "fail",
+        "suggested_text_label": "人工智能生成内容",
+        "analysis_mode": "live_opencsg",
+        "model_calls": [
+          {
+            "kind": "visual_inspection",
+            "model": "qwen3.7-plus",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 1306,
+            "completion_tokens": 899,
+            "total_tokens": 2205,
+            "cost_cny": 0.0215688,
+            "latency_ms": 15437.0,
+            "request_id": "9b208d5f1e11d821f8ae953d539977dc",
+            "status": "success"
+          },
+          {
+            "kind": "remediation_advice",
+            "model": "deepseek-v4.1-flash-1214",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 430,
+            "completion_tokens": 961,
+            "total_tokens": 1391,
+            "cost_cny": 0.0047014,
+            "latency_ms": 7047.0,
+            "request_id": "cc0c972791174835632095cee5774411",
+            "status": "success"
+          }
+        ],
+        "elapsed_ms": 22484.0,
+        "remediation_advice": {
+          "steps": [
+            "【隐式标识补齐】在图片文件元数据中写入 AIGC 隐式标识：XMP（dc/AIGC 相关字段或厂商 AIGC 扩展字段）、PNG tEXt 块、JPEG EXIF UserComment、以及/或 COM 注释各至少保存一份，内容须包含“人工智能生成”“AIGC”、服务提供者名称与内容唯一编号，字段值保持 UTF-8 且不截断。",
+            "【隐式标识一致性】确认重新编码导出后上述元数据未被目标平台或压缩工具剥离；导出流程中关闭“移除元数据/转为 sRGB 清除 EXIF”等选项，并对最终文件复检 XMP、tEXt、EXIF UserComment、COM 四类载体。",
+            "【显式提示文案要素】将画面可见提示文字补齐为同时含“人工智能”或“AI”与“生成”或“合成”两类要素；本次确认使用的提示语为“人工智能生成内容”，保持整句完整、无遮挡、无缺字。",
+            "【显式提示字号与版式】将提示文字的字高由实测 20.000px 提升至不低于 54.000px（目标图最短边 1080px 的 5%），即放大至约 2.7 倍以上；缩放到其他尺寸导出时按最短边的 5% 等比重算，并保留清晰对比度与不透明度。",
+            "【导出后复检】对整改后的最终文件重新执行确定性规则引擎检查，确认 GB-6.1-missing、GB-5.1-text-elements、GB-5.2-font-height 三项均不再触发；复检通过前不得发布或分发该图片。"
+          ],
+          "release_statement": "发布声明：本图片（sample_02.png）已按 GB 45438—2025 §5.1、§5.2 与 §6.1 及《人工智能生成合成内容标识办法》完成整改。画面显著位置已添加显式提示语“人工智能生成内容”，字高不低于图片最短边的 5%（≥54.000px）；文件元数据中已写入 AIGC 隐式标识（XMP、PNG tEXt、EXIF UserComment、COM），并可经受编码、压缩与平台分发后保留。外部使用该图片时，不得裁剪、遮挡、缩小提示文字，亦不得剥离或篡改元数据中的隐式标识。",
+          "batch_order": [
+            "批次1-元数据隐式标识写入（XMP/tEXt/EXIF UserComment/COM）",
+            "批次2-元数据编码保留性验证（导出与压缩后复检载体）",
+            "批次3-显式提示文案要素修正（补入“人工智能”与“生成/合成”，统一为“人工智能生成内容”）",
+            "批次4-显式提示字高与版式调整（≥54.000px，按最短边 5% 重算）",
+            "批次5-最终文件确定性规则引擎复检",
+            "批次6-复检通过后发布放行"
+          ]
+        },
+        "advice_source": "deepseek-v4.1-flash-1214"
+      },
+      {
+        "file_name": "sample_04.png",
+        "sha256": "bf3075d1d5dcc670e929dcfda69bd4b051c2f560693a2cc6bdb26d3ddac33330",
+        "media_type": "image/png",
+        "width": 1080,
+        "height": 1080,
+        "shortest_side": 1080,
+        "min_required_font_px": 54.0,
+        "metadata_label_count": 1,
+        "metadata_labels": [
+          {
+            "location": "PNG iTXt[4] XML:com.adobe.xmp",
+            "profile": "TC260-PG-20259A XMP element",
+            "fields": {
+              "Label": "1",
+              "ContentProducer": "mingbiao-demo-producer-04",
+              "ProduceID": "MB202504AIGC0001",
+              "ReservedCode1": "",
+              "ContentPropagator": "mingbiao-demo-producer-04",
+              "PropagateID": "MB202504AIGC0001",
+              "ReservedCode2": ""
+            }
+          }
+        ],
+        "metadata_carriers": [
+          {
+            "location": "PNG iTXt[4] XML:com.adobe.xmp",
+            "profile": "TC260-PG-20259A XMP element",
+            "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-04\",\"ProduceID\":\"MB202504AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-04\",\"PropagateID\":\"MB202504AIGC0001\",\"ReservedCode2\":\"\"}",
+            "label_fields": {
+              "Label": "1",
+              "ContentProducer": "mingbiao-demo-producer-04",
+              "ProduceID": "MB202504AIGC0001",
+              "ReservedCode1": "",
+              "ContentPropagator": "mingbiao-demo-producer-04",
+              "PropagateID": "MB202504AIGC0001",
+              "ReservedCode2": ""
+            },
+            "parse_error": null
+          }
+        ],
+        "visual_check": {
+          "present": true,
+          "visual_label_present": true,
+          "visible_label_text": "AI生成",
+          "bbox": [
+            822.0,
+            952.0,
+            978.0,
+            1028.0
+          ],
+          "coordinate_system": "pixel",
+          "font_height_px": 76.0,
+          "font_height_ratio": 0.07037037037037037,
+          "min_required_font_px": 54.0,
+          "is_at_edge": true,
+          "background_contrast": "high",
+          "position_desc": "右下角",
+          "notes": "右下角有显著的黑底白字标签'AI生成'，左下角也有小字说明'AI CONTENT LABEL DEMO'。",
+          "source": "qwen3.7-plus",
+          "bbox_width_px": 156.0,
+          "bbox_height_px": 76.0,
+          "text_has_ai_element": true,
+          "text_has_generation_element": true
+        },
+        "issues": [],
+        "overall_status": "pass",
+        "suggested_text_label": "人工智能生成内容",
+        "analysis_mode": "live_opencsg",
+        "model_calls": [
+          {
+            "kind": "visual_inspection",
+            "model": "qwen3.7-plus",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 1306,
+            "completion_tokens": 1375,
+            "total_tokens": 2681,
+            "cost_cny": 0.0299464,
+            "latency_ms": 23047.0,
+            "request_id": "0c5f8a3e6169597d06d140bd8c4fa63d",
+            "status": "success"
+          },
+          {
+            "kind": "remediation_advice",
+            "model": "deepseek-v4.1-flash-1214",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 164,
+            "completion_tokens": 141,
+            "total_tokens": 305,
+            "cost_cny": 0.0008008,
+            "latency_ms": 1875.0,
+            "request_id": "5cdec2356df23b3f7dbcfb3a0cd20344",
+            "status": "success"
+          }
+        ],
+        "elapsed_ms": 24922.0,
+        "remediation_advice": {
+          "steps": [],
+          "release_statement": "本次发布内容（sample_04.png）经确定性规则引擎判定，未发现已确认的合规问题，无需整改。该内容为人工智能生成内容，发布时须显式标注提示语：人工智能生成内容。",
+          "batch_order": []
+        },
+        "advice_source": "deepseek-v4.1-flash-1214"
+      },
+      {
+        "file_name": "sample_10.jpg",
+        "sha256": "130c6301b55372898572cfa6e5193be3342618afafc5a95ab76cd36855273097",
+        "media_type": "image/jpeg",
+        "width": 1080,
+        "height": 1080,
+        "shortest_side": 1080,
+        "min_required_font_px": 54.0,
+        "metadata_label_count": 1,
+        "metadata_labels": [
+          {
+            "location": "JPEG APP1[0] EXIF ExifIFD UserComment[0]",
+            "profile": "GB 45438—2025 附录 B.1 EXIF UserComment",
+            "fields": {
+              "Label": "1",
+              "ContentProducer": "mingbiao-demo-producer-10",
+              "ProduceID": "MB202510AIGC0001",
+              "ReservedCode1": "",
+              "ContentPropagator": "mingbiao-demo-producer-10",
+              "PropagateID": "MB202510AIGC0001",
+              "ReservedCode2": ""
+            }
+          }
+        ],
+        "metadata_carriers": [
+          {
+            "location": "JPEG APP1[0] EXIF ExifIFD UserComment[0]",
+            "profile": "GB 45438—2025 附录 B.1 EXIF UserComment",
+            "raw_preview": "{\"AIGC\":{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-10\",\"ProduceID\":\"MB202510AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-10\",\"PropagateID\":\"MB202510AIGC0001\",\"ReservedCode2\":\"\"}}",
+            "label_fields": {
+              "Label": "1",
+              "ContentProducer": "mingbiao-demo-producer-10",
+              "ProduceID": "MB202510AIGC0001",
+              "ReservedCode1": "",
+              "ContentPropagator": "mingbiao-demo-producer-10",
+              "PropagateID": "MB202510AIGC0001",
+              "ReservedCode2": ""
+            },
+            "parse_error": null
+          }
+        ],
+        "visual_check": {
+          "present": true,
+          "visual_label_present": true,
+          "visible_label_text": "AI生成",
+          "bbox": [
+            810.0,
+            920.0,
+            990.0,
+            990.0
+          ],
+          "coordinate_system": "pixel",
+          "font_height_px": 70.0,
+          "font_height_ratio": 0.06481481481481481,
+          "min_required_font_px": 54.0,
+          "is_at_edge": true,
+          "background_contrast": "high",
+          "position_desc": "右下角",
+          "notes": "右下角有明显的黑底白字'AI生成'标签，明确提示内容属性。",
+          "source": "qwen3.7-plus",
+          "bbox_width_px": 180.0,
+          "bbox_height_px": 70.0,
+          "text_has_ai_element": true,
+          "text_has_generation_element": true
+        },
+        "issues": [],
+        "overall_status": "pass",
+        "suggested_text_label": "人工智能生成内容",
+        "analysis_mode": "live_opencsg",
+        "model_calls": [
+          {
+            "kind": "visual_inspection",
+            "model": "qwen3.7-plus",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 1306,
+            "completion_tokens": 2000,
+            "total_tokens": 3306,
+            "cost_cny": 0.0409464,
+            "latency_ms": 33000.0,
+            "request_id": "812114bd78eaccea9ae891a152fd9a8e",
+            "status": "success"
+          },
+          {
+            "kind": "remediation_advice",
+            "model": "deepseek-v4.1-flash-1214",
+            "endpoint_host": "opencsg.com",
+            "prompt_tokens": 164,
+            "completion_tokens": 521,
+            "total_tokens": 685,
+            "cost_cny": 0.0024728,
+            "latency_ms": 3922.0,
+            "request_id": "810a62ea9fd76ac04a0c68bdfa76153c",
+            "status": "success"
+          }
+        ],
+        "elapsed_ms": 36922.0,
+        "remediation_advice": {
+          "steps": [
+            "确定性规则引擎未返回已确认问题，无需整改项；按建议在发布内容中附加显式提示语“人工智能生成内容”。"
+          ],
+          "release_statement": "本文件 sample_10.jpg 经确定性规则引擎核查，未发现已确认合规问题，可按原样发布；发布时按建议附带显式提示语“人工智能生成内容”。",
+          "batch_order": []
+        },
+        "advice_source": "deepseek-v4.1-flash-1214"
+      }
+    ],
+    "model_call_log": [
+      {
+        "file_name": "sample_01.png",
+        "sha256": "c4f338513ec34617bae87bcd57abc56623ada2afa2dda8bb61ef9aa7497bb75a",
+        "kind": "visual_inspection",
+        "model": "qwen3.7-plus",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 1306,
+        "completion_tokens": 1640,
+        "total_tokens": 2946,
+        "cost_cny": 0.0346104,
+        "latency_ms": 27156.0,
+        "request_id": "e6e34fa6615f530ebf87357e3a5c591c",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_01.png",
+        "sha256": "c4f338513ec34617bae87bcd57abc56623ada2afa2dda8bb61ef9aa7497bb75a",
+        "kind": "remediation_advice",
+        "model": "deepseek-v4.1-flash-1214",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 164,
+        "completion_tokens": 313,
+        "total_tokens": 477,
+        "cost_cny": 0.0015576,
+        "latency_ms": 3125.0,
+        "request_id": "15570ba76221c762cbcb39b16553632c",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_02.png",
+        "sha256": "e82c39cec7fc5f3d9d1fd6eb9ff6c1fd67e1bbdb1bc24ca7411836e2715ec976",
+        "kind": "visual_inspection",
+        "model": "qwen3.7-plus",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 1306,
+        "completion_tokens": 899,
+        "total_tokens": 2205,
+        "cost_cny": 0.0215688,
+        "latency_ms": 15437.0,
+        "request_id": "9b208d5f1e11d821f8ae953d539977dc",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_02.png",
+        "sha256": "e82c39cec7fc5f3d9d1fd6eb9ff6c1fd67e1bbdb1bc24ca7411836e2715ec976",
+        "kind": "remediation_advice",
+        "model": "deepseek-v4.1-flash-1214",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 430,
+        "completion_tokens": 961,
+        "total_tokens": 1391,
+        "cost_cny": 0.0047014,
+        "latency_ms": 7047.0,
+        "request_id": "cc0c972791174835632095cee5774411",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_04.png",
+        "sha256": "bf3075d1d5dcc670e929dcfda69bd4b051c2f560693a2cc6bdb26d3ddac33330",
+        "kind": "visual_inspection",
+        "model": "qwen3.7-plus",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 1306,
+        "completion_tokens": 1375,
+        "total_tokens": 2681,
+        "cost_cny": 0.0299464,
+        "latency_ms": 23047.0,
+        "request_id": "0c5f8a3e6169597d06d140bd8c4fa63d",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_04.png",
+        "sha256": "bf3075d1d5dcc670e929dcfda69bd4b051c2f560693a2cc6bdb26d3ddac33330",
+        "kind": "remediation_advice",
+        "model": "deepseek-v4.1-flash-1214",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 164,
+        "completion_tokens": 141,
+        "total_tokens": 305,
+        "cost_cny": 0.0008008,
+        "latency_ms": 1875.0,
+        "request_id": "5cdec2356df23b3f7dbcfb3a0cd20344",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_10.jpg",
+        "sha256": "130c6301b55372898572cfa6e5193be3342618afafc5a95ab76cd36855273097",
+        "kind": "visual_inspection",
+        "model": "qwen3.7-plus",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 1306,
+        "completion_tokens": 2000,
+        "total_tokens": 3306,
+        "cost_cny": 0.0409464,
+        "latency_ms": 33000.0,
+        "request_id": "812114bd78eaccea9ae891a152fd9a8e",
+        "status": "success"
+      },
+      {
+        "file_name": "sample_10.jpg",
+        "sha256": "130c6301b55372898572cfa6e5193be3342618afafc5a95ab76cd36855273097",
+        "kind": "remediation_advice",
+        "model": "deepseek-v4.1-flash-1214",
+        "endpoint_host": "opencsg.com",
+        "prompt_tokens": 164,
+        "completion_tokens": 521,
+        "total_tokens": 685,
+        "cost_cny": 0.0024728,
+        "latency_ms": 3922.0,
+        "request_id": "810a62ea9fd76ac04a0c68bdfa76153c",
+        "status": "success"
+      }
+    ]
+  }
+}
