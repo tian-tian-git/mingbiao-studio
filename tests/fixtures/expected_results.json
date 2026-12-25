@@ -1,0 +1,356 @@
+{
+  "sample-01": {
+    "filename": "sample_01.png",
+    "role": "producer",
+    "expected_status": "pass",
+    "metadata_label_count": 1,
+    "key_rule_ids": [],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 65,
+      "font_height_ratio": 0.06018518518518518,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        803,
+        954,
+        1003,
+        1019
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-02": {
+    "filename": "sample_02.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 0,
+    "key_rule_ids": [
+      "GB-6.1-missing",
+      "GB-5.2-visual-review"
+    ],
+    "visual": {
+      "present": false,
+      "font_height_px": null,
+      "font_height_ratio": null
+    },
+    "visual_hint": {
+      "present": false,
+      "visible_label_text": "",
+      "position_desc": "未添加显式提示",
+      "background_contrast": "unknown"
+    }
+  },
+  "sample-03": {
+    "filename": "sample_03.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 1,
+    "key_rule_ids": [
+      "GB-5.2-font-height"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 22,
+      "font_height_ratio": 0.020370370370370372,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        944,
+        1362,
+        1012,
+        1384
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-04": {
+    "filename": "sample_04.png",
+    "role": "producer",
+    "expected_status": "pass",
+    "metadata_label_count": 1,
+    "key_rule_ids": [],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 54,
+      "font_height_ratio": 0.05,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        840,
+        968,
+        1006,
+        1022
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-05": {
+    "filename": "sample_05.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 1,
+    "key_rule_ids": [
+      "GB-5.1-text-elements"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI绘图",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI绘图",
+      "bbox": [
+        824,
+        963,
+        1005,
+        1021
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-06": {
+    "filename": "sample_06.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 1,
+    "key_rule_ids": [
+      "GB-5.2-position"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": false
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        450,
+        691,
+        629,
+        749
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "画面中央",
+      "is_at_edge": false,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-07": {
+    "filename": "sample_07.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 2,
+    "key_rule_ids": [
+      "GB-6.1c-duplicate"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        826,
+        963,
+        1005,
+        1021
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-08": {
+    "filename": "sample_08.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 1,
+    "key_rule_ids": [
+      "GB-E-label-value"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        826,
+        963,
+        1005,
+        1021
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-09": {
+    "filename": "sample_09.png",
+    "role": "producer",
+    "expected_status": "fail",
+    "metadata_label_count": 1,
+    "key_rule_ids": [
+      "GB-E-producer-consistency"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        826,
+        1323,
+        1005,
+        1381
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-10": {
+    "filename": "sample_10.jpg",
+    "role": "producer",
+    "expected_status": "pass",
+    "metadata_label_count": 1,
+    "key_rule_ids": [],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        826,
+        963,
+        1005,
+        1021
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-11": {
+    "filename": "sample_11.png",
+    "role": "producer",
+    "expected_status": "pass",
+    "metadata_label_count": 1,
+    "key_rule_ids": [],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        826,
+        963,
+        1005,
+        1021
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  },
+  "sample-12": {
+    "filename": "sample_12.png",
+    "role": "producer",
+    "expected_status": "warn",
+    "metadata_label_count": 1,
+    "key_rule_ids": [
+      "GB-E-non-ascii"
+    ],
+    "visual": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "font_height_px": 58,
+      "font_height_ratio": 0.053703703703703705,
+      "is_at_edge": true
+    },
+    "visual_hint": {
+      "present": true,
+      "visible_label_text": "AI生成",
+      "bbox": [
+        826,
+        1323,
+        1005,
+        1381
+      ],
+      "coordinate_system": "pixel",
+      "position_desc": "右下角",
+      "is_at_edge": true,
+      "background_contrast": "high",
+      "notes": "由样本生成器按实际文字 alpha 边界记录"
+    }
+  }
+}

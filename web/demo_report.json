@@ -1,0 +1,1120 @@
+{
+  "product": "明标 Studio",
+  "report_version": "1.0",
+  "ruleset_version": "GB45438-2025+TC260-PG-20259A/v1.0",
+  "rule_notes": "图片字高按 VLM/演示夹具文字框高度 ÷ 真实像素最短边计算；边/角操作化为框中心位于任一 25% 边界带。",
+  "generated_at": "2026-12-25T01:32:32.116820+00:00",
+  "role": "producer",
+  "requested_vlm": false,
+  "requested_llm_advice": false,
+  "analysis_mode": "local_rules",
+  "summary": {
+    "total": 12,
+    "pass": 4,
+    "warn": 1,
+    "fail": 7,
+    "pass_rate": 0.3333,
+    "metadata_missing_or_abnormal": 5,
+    "visual_noncompliant": 4,
+    "duplicate_metadata": 1,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "cost_cny": 0,
+    "max_batch_cost_cny": 5.0,
+    "average_elapsed_ms": 0.0,
+    "batch_elapsed_ms": 0.0
+  },
+  "images": [
+    {
+      "file_name": "sample_01.png",
+      "sha256": "c4f338513ec34617bae87bcd57abc56623ada2afa2dda8bb61ef9aa7497bb75a",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-01",
+            "ProduceID": "MB202501AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-01",
+            "PropagateID": "MB202501AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-01\",\"ProduceID\":\"MB202501AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-01\",\"PropagateID\":\"MB202501AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-01",
+            "ProduceID": "MB202501AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-01",
+            "PropagateID": "MB202501AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          803.0,
+          954.0,
+          1003.0,
+          1019.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 65.0,
+        "font_height_ratio": 0.06018518518518518,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 200.0,
+        "bbox_height_px": 65.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [],
+      "overall_status": "pass",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "当前确定性检查未发现错误；发布前仍应人工复核实际渲染与目标平台要求。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-01"
+    },
+    {
+      "file_name": "sample_02.png",
+      "sha256": "e82c39cec7fc5f3d9d1fd6eb9ff6c1fd67e1bbdb1bc24ca7411836e2715ec976",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 0,
+      "metadata_labels": [],
+      "metadata_carriers": [],
+      "visual_check": {
+        "present": false,
+        "visual_label_present": false,
+        "visible_label_text": "",
+        "bbox": null,
+        "coordinate_system": null,
+        "font_height_px": null,
+        "font_height_ratio": null,
+        "min_required_font_px": 54.0,
+        "is_at_edge": null,
+        "background_contrast": "unknown",
+        "position_desc": "未添加显式提示",
+        "notes": "",
+        "source": "offline_fixture"
+      },
+      "issues": [
+        {
+          "rule_id": "GB-6.1-missing",
+          "standard_ref": "GB 45438—2025 §6.1 / 《人工智能生成合成内容标识办法》",
+          "severity": "error",
+          "title": "缺少文件元数据隐式标识",
+          "detail": "按 AI 图片声明检查，未发现 XMP、tEXt、EXIF UserComment、COM 等载体中的 AIGC 隐式标识。"
+        },
+        {
+          "rule_id": "GB-5.2-visual-review",
+          "standard_ref": "GB 45438—2025 §5.2",
+          "severity": "warning",
+          "title": "未识别到显式提示，需人工复核",
+          "detail": "当前模式未获得可用文字框；不硬判字高不合格，请人工确认画面边/角是否有 AI 生成或合成提示。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "在发布工具中补写一份符合附录 E 的 AIGC 文件元数据隐式标识，保留原始文件。",
+          "在图片边或角添加“人工智能生成内容”，文字框高度至少为画面最短边的 5%，并确保清晰易辨。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-02"
+    },
+    {
+      "file_name": "sample_03.png",
+      "sha256": "751d9bf8bd439bdc5cdbe1a772fb378c299dbeb3a8e0e10d0f16a1e498ee9589",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1440,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-03",
+            "ProduceID": "MB202503AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-03",
+            "PropagateID": "MB202503AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-03\",\"ProduceID\":\"MB202503AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-03\",\"PropagateID\":\"MB202503AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-03",
+            "ProduceID": "MB202503AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-03",
+            "PropagateID": "MB202503AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          944.0,
+          1362.0,
+          1012.0,
+          1384.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 22.0,
+        "font_height_ratio": 0.020370370370370372,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 68.0,
+        "bbox_height_px": 22.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [
+        {
+          "rule_id": "GB-5.2-font-height",
+          "standard_ref": "GB 45438—2025 §5.2",
+          "severity": "error",
+          "title": "显式提示字高不足 5%",
+          "detail": "实测文字框高 22.000px，占最短边 2.037%；要求至少 54.000px（5%）。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "在图片边或角添加“人工智能生成内容”，文字框高度至少为画面最短边的 5%，并确保清晰易辨。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-03"
+    },
+    {
+      "file_name": "sample_04.png",
+      "sha256": "bf3075d1d5dcc670e929dcfda69bd4b051c2f560693a2cc6bdb26d3ddac33330",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-04",
+            "ProduceID": "MB202504AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-04",
+            "PropagateID": "MB202504AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-04\",\"ProduceID\":\"MB202504AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-04\",\"PropagateID\":\"MB202504AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-04",
+            "ProduceID": "MB202504AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-04",
+            "PropagateID": "MB202504AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          840.0,
+          968.0,
+          1006.0,
+          1022.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 54.0,
+        "font_height_ratio": 0.05,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 166.0,
+        "bbox_height_px": 54.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [],
+      "overall_status": "pass",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "当前确定性检查未发现错误；发布前仍应人工复核实际渲染与目标平台要求。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-04"
+    },
+    {
+      "file_name": "sample_05.png",
+      "sha256": "b78e78723b2382b49678a18cdcd0e0a089b6e4451d86e2d51dcb2763ea2a1ff0",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-05",
+            "ProduceID": "MB202505AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-05",
+            "PropagateID": "MB202505AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-05\",\"ProduceID\":\"MB202505AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-05\",\"PropagateID\":\"MB202505AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-05",
+            "ProduceID": "MB202505AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-05",
+            "PropagateID": "MB202505AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI绘图",
+        "bbox": [
+          824.0,
+          963.0,
+          1005.0,
+          1021.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 181.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": false
+      },
+      "issues": [
+        {
+          "rule_id": "GB-5.1-text-elements",
+          "standard_ref": "GB 45438—2025 §5.1 / §5.2",
+          "severity": "error",
+          "title": "显式提示文案要素不全",
+          "detail": "文字须同时包含“人工智能”或“AI”（不区分大小写），以及“生成”或“合成”。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "在图片边或角添加“人工智能生成内容”，文字框高度至少为画面最短边的 5%，并确保清晰易辨。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-05"
+    },
+    {
+      "file_name": "sample_06.png",
+      "sha256": "59f7af4aaf0283486807a23a9c69951b06502f98a3329b4c909b7be50ce85183",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1440,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-06",
+            "ProduceID": "MB202506AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-06",
+            "PropagateID": "MB202506AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-06\",\"ProduceID\":\"MB202506AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-06\",\"PropagateID\":\"MB202506AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-06",
+            "ProduceID": "MB202506AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-06",
+            "PropagateID": "MB202506AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          450.0,
+          691.0,
+          629.0,
+          749.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": false,
+        "background_contrast": "high",
+        "position_desc": "画面中央",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [
+        {
+          "rule_id": "GB-5.2-position",
+          "standard_ref": "GB 45438—2025 §5.2（操作化口径）",
+          "severity": "error",
+          "title": "显式提示不在边或角",
+          "detail": "文字框中心未落入距任一边缘 25% 宽度/高度的边界带；25% 为本工具对“边或角”的操作化阈值。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "在图片边或角添加“人工智能生成内容”，文字框高度至少为画面最短边的 5%，并确保清晰易辨。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-06"
+    },
+    {
+      "file_name": "sample_07.png",
+      "sha256": "026a6a79860556ced829ae006bd3604bce8e7c0805be214677f2c28b19c9d988",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 2,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-07",
+            "ProduceID": "MB202507AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-07",
+            "PropagateID": "MB202507AIGC0001",
+            "ReservedCode2": ""
+          }
+        },
+        {
+          "location": "PNG tEXt[5] AIGC",
+          "profile": "GB 45438—2025 附录 B.2 tEXt",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-07",
+            "ProduceID": "MB202507AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-07",
+            "PropagateID": "MB202507AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-07\",\"ProduceID\":\"MB202507AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-07\",\"PropagateID\":\"MB202507AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-07",
+            "ProduceID": "MB202507AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-07",
+            "PropagateID": "MB202507AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        },
+        {
+          "location": "PNG tEXt[5] AIGC",
+          "profile": "GB 45438—2025 附录 B.2 tEXt",
+          "raw_preview": "{\"AIGC\":{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-07\",\"ProduceID\":\"MB202507AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-07\",\"PropagateID\":\"MB202507AIGC0001\",\"ReservedCode2\":\"\"}}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-07",
+            "ProduceID": "MB202507AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-07",
+            "PropagateID": "MB202507AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          826.0,
+          963.0,
+          1005.0,
+          1021.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [
+        {
+          "rule_id": "GB-6.1c-duplicate",
+          "standard_ref": "GB 45438—2025 §6.1(c)",
+          "severity": "error",
+          "title": "文件元数据隐式标识重复",
+          "detail": "共扫描到 2 份隐式标识；即使内容相同，同一 AI 文件也只应保留 1 份。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "使用补标副本的重复合并选项，仅合并 AIGC 标识为一份，其他元数据保持不变。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-07"
+    },
+    {
+      "file_name": "sample_08.png",
+      "sha256": "1642c3642811c534f91d273ecba6ec9b2d2cc5cf94e8130162d4ba9ed9196c7b",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "0",
+            "ContentProducer": "mingbiao-demo-producer-08",
+            "ProduceID": "MB202508AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-08",
+            "PropagateID": "MB202508AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"0\",\"ContentProducer\":\"mingbiao-demo-producer-08\",\"ProduceID\":\"MB202508AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-08\",\"PropagateID\":\"MB202508AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "0",
+            "ContentProducer": "mingbiao-demo-producer-08",
+            "ProduceID": "MB202508AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-08",
+            "PropagateID": "MB202508AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          826.0,
+          963.0,
+          1005.0,
+          1021.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [
+        {
+          "rule_id": "GB-E-label-value",
+          "standard_ref": "GB 45438—2025 附录 E",
+          "severity": "ERROR",
+          "title": "Label 取值无效",
+          "detail": "Label='0'；只允许 '1'（属于）、'2'（可能）、'3'（疑似）。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "按附录 E 修正七个字符串字段；Label 仅使用 1、2、3，制作与传播必填字段不可为空。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-08"
+    },
+    {
+      "file_name": "sample_09.png",
+      "sha256": "9ab96720ba985ddebaf5a90dd2a3aa6e68fcaa1d765a9e9a87234d88d10f9367",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1440,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-09",
+            "ProduceID": "MB202509AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "different-forwarding-service",
+            "PropagateID": "FORWARD-ID-NOT-PRODUCER",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-09\",\"ProduceID\":\"MB202509AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"different-forwarding-service\",\"PropagateID\":\"FORWARD-ID-NOT-PRODUCER\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-09",
+            "ProduceID": "MB202509AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "different-forwarding-service",
+            "PropagateID": "FORWARD-ID-NOT-PRODUCER",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          826.0,
+          1323.0,
+          1005.0,
+          1381.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [
+        {
+          "rule_id": "GB-E-producer-consistency",
+          "standard_ref": "GB 45438—2025 附录 E 注 1",
+          "severity": "ERROR",
+          "title": "制作方首次写入的传播要素不一致",
+          "detail": "ContentPropagator 必须等于 ContentProducer；PropagateID 必须等于 ProduceID。"
+        }
+      ],
+      "overall_status": "fail",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "按附录 E 修正七个字符串字段；Label 仅使用 1、2、3，制作与传播必填字段不可为空。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-09"
+    },
+    {
+      "file_name": "sample_10.jpg",
+      "sha256": "130c6301b55372898572cfa6e5193be3342618afafc5a95ab76cd36855273097",
+      "media_type": "image/jpeg",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "JPEG APP1[0] EXIF ExifIFD UserComment[0]",
+          "profile": "GB 45438—2025 附录 B.1 EXIF UserComment",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-10",
+            "ProduceID": "MB202510AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-10",
+            "PropagateID": "MB202510AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "JPEG APP1[0] EXIF ExifIFD UserComment[0]",
+          "profile": "GB 45438—2025 附录 B.1 EXIF UserComment",
+          "raw_preview": "{\"AIGC\":{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-10\",\"ProduceID\":\"MB202510AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-10\",\"PropagateID\":\"MB202510AIGC0001\",\"ReservedCode2\":\"\"}}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-10",
+            "ProduceID": "MB202510AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-10",
+            "PropagateID": "MB202510AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          826.0,
+          963.0,
+          1005.0,
+          1021.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [],
+      "overall_status": "pass",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "当前确定性检查未发现错误；发布前仍应人工复核实际渲染与目标平台要求。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-10"
+    },
+    {
+      "file_name": "sample_11.png",
+      "sha256": "416af1021e2f2dbe45a63b3f2c57c4d57baedb0ce1c9551824d2d8df7ecb6ca0",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1080,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-11",
+            "ProduceID": "MB202511AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-11",
+            "PropagateID": "MB202511AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG iTXt[4] XML:com.adobe.xmp",
+          "profile": "TC260-PG-20259A XMP element",
+          "raw_preview": "{\"Label\":\"1\",\"ContentProducer\":\"mingbiao-demo-producer-11\",\"ProduceID\":\"MB202511AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"mingbiao-demo-producer-11\",\"PropagateID\":\"MB202511AIGC0001\",\"ReservedCode2\":\"\"}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "mingbiao-demo-producer-11",
+            "ProduceID": "MB202511AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "mingbiao-demo-producer-11",
+            "PropagateID": "MB202511AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          826.0,
+          963.0,
+          1005.0,
+          1021.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [],
+      "overall_status": "pass",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "当前确定性检查未发现错误；发布前仍应人工复核实际渲染与目标平台要求。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-11"
+    },
+    {
+      "file_name": "sample_12.png",
+      "sha256": "d86fed9b3c7b2e3a99a7632f2714b841545f3a92fb1937365058b66b7fc9415a",
+      "media_type": "image/png",
+      "width": 1080,
+      "height": 1440,
+      "shortest_side": 1080,
+      "min_required_font_px": 54.0,
+      "metadata_label_count": 1,
+      "metadata_labels": [
+        {
+          "location": "PNG tEXt[4] AIGC",
+          "profile": "GB 45438—2025 附录 B.2 tEXt",
+          "fields": {
+            "Label": "1",
+            "ContentProducer": "明标内容制作方",
+            "ProduceID": "MB202512AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "明标内容制作方",
+            "PropagateID": "MB202512AIGC0001",
+            "ReservedCode2": ""
+          }
+        }
+      ],
+      "metadata_carriers": [
+        {
+          "location": "PNG tEXt[4] AIGC",
+          "profile": "GB 45438—2025 附录 B.2 tEXt",
+          "raw_preview": "{\"AIGC\":{\"Label\":\"1\",\"ContentProducer\":\"明标内容制作方\",\"ProduceID\":\"MB202512AIGC0001\",\"ReservedCode1\":\"\",\"ContentPropagator\":\"明标内容制作方\",\"PropagateID\":\"MB202512AIGC0001\",\"ReservedCode2\":\"\"}}",
+          "label_fields": {
+            "Label": "1",
+            "ContentProducer": "明标内容制作方",
+            "ProduceID": "MB202512AIGC0001",
+            "ReservedCode1": "",
+            "ContentPropagator": "明标内容制作方",
+            "PropagateID": "MB202512AIGC0001",
+            "ReservedCode2": ""
+          },
+          "parse_error": null
+        }
+      ],
+      "visual_check": {
+        "present": true,
+        "visual_label_present": true,
+        "visible_label_text": "AI生成",
+        "bbox": [
+          826.0,
+          1323.0,
+          1005.0,
+          1381.0
+        ],
+        "coordinate_system": "pixel",
+        "font_height_px": 58.0,
+        "font_height_ratio": 0.053703703703703705,
+        "min_required_font_px": 54.0,
+        "is_at_edge": true,
+        "background_contrast": "high",
+        "position_desc": "右下角",
+        "notes": "由样本生成器按实际文字 alpha 边界记录",
+        "source": "offline_fixture",
+        "bbox_width_px": 179.0,
+        "bbox_height_px": 58.0,
+        "text_has_ai_element": true,
+        "text_has_generation_element": true
+      },
+      "issues": [
+        {
+          "rule_id": "GB-E-non-ascii",
+          "standard_ref": "GB 45438—2025 附录 E",
+          "severity": "WARN",
+          "title": "字段含非 ASCII 字符",
+          "detail": "ContentProducer 含非 ASCII 字符，跨平台交换时可能发生编码兼容问题。"
+        },
+        {
+          "rule_id": "GB-E-non-ascii",
+          "standard_ref": "GB 45438—2025 附录 E",
+          "severity": "WARN",
+          "title": "字段含非 ASCII 字符",
+          "detail": "ContentPropagator 含非 ASCII 字符，跨平台交换时可能发生编码兼容问题。"
+        }
+      ],
+      "overall_status": "warn",
+      "suggested_text_label": "人工智能生成内容",
+      "analysis_mode": "local_rules",
+      "model_calls": [],
+      "elapsed_ms": 0.0,
+      "remediation_advice": {
+        "steps": [
+          "按附录 E 修正七个字符串字段；Label 仅使用 1、2、3，制作与传播必填字段不可为空。"
+        ],
+        "release_statement": "本素材包含人工智能生成或合成内容，已按适用要求添加显式与隐式标识，发布前请再次核对画面与文件元数据。",
+        "batch_order": [
+          "先处理不通过项",
+          "再复核警告项",
+          "最后归档通过项及调用台账"
+        ]
+      },
+      "advice_source": "local_rules",
+      "sample_id": "sample-12"
+    }
+  ],
+  "model_call_log": [],
+  "snapshot_note": "此快照由真实本地规则流水线生成；样例视觉框来自独立离线测试夹具，仅用于演示几何计算，不代表调用过视觉模型。新上传图片由浏览器本地解析器实时检查。"
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="明标 Studio：AIGC 图片发布合规体检、整改与溯源台账工作台">
+  <title>明标 Studio · AIGC 发布合规与溯源体检</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">明</div><div><div class="brand-title">明标 Studio</div><div class="brand-subtitle">AIGC 发布合规与溯源体检</div></div></div>
+    <div class="top-actions"><span id="modeBadge" class="mode-badge local"><i></i><span>正在检测运行模式</span></span><span id="modelLabel" class="model-label">本地确定性规则</span><button id="settingsBtn" class="icon-button" aria-label="打开运行设置">设置</button></div>
+  </header>
+  <div id="staticBanner" class="static-banner" hidden>静态演示模式：样例来自真实离线流水线快照；新拖入的 PNG/JPEG 由浏览器本地解析器实时检查，不会伪装成模型调用。</div>
+  <div class="layout">
+    <aside class="sidebar">
+      <section class="step-section"><div class="step-heading"><span>1</span><h2>导入素材</h2></div>
+        <div id="dropZone" class="drop-zone" tabindex="0"><div class="upload-icon">↑</div><strong>拖入或选择商品图</strong><span>PNG / JPEG · 单张 ≤ 8MB · 单批 ≤ 30 张</span><button id="uploadBtn" class="button secondary">选择本地图片</button><input id="fileInput" type="file" accept="image/png,image/jpeg" multiple hidden></div>
+        <button id="loadSamplesBtn" class="button sample-button"><span>载入 12 个典型样例</span><small>一键演示完整合规体检</small></button>
+        <label class="field-label" for="roleSelect">写入角色</label><select id="roleSelect"><option value="producer">制作方 producer</option><option value="propagator">传播方 propagator</option></select>
+        <label class="switch-row"><span><strong>OpenCSG 多模态视觉复核</strong><small>qwen3.7-plus · 需服务端 Key</small></span><input id="vlmToggle" type="checkbox" role="switch"></label>
+        <label class="switch-row"><span><strong>AI 整改建议</strong><small>deepseek-v4.1-flash-1214</small></span><input id="adviceToggle" type="checkbox" role="switch"></label>
+      </section>
+      <section class="step-section"><div class="step-heading"><span>2</span><h2>开始体检</h2></div><button id="inspectBtn" class="button primary" disabled>开始合规体检 <b>→</b></button><p id="selectionInfo" class="selection-info">尚未选择素材</p></section>
+      <section class="step-section compact"><div class="step-heading"><span>3</span><h2>查看报告与整改</h2></div><p>点击结果卡片查看七字段、规则依据、模型调用与补标副本。</p></section>
+      <section class="step-section compact"><div class="step-heading"><span>4</span><h2>导出台账</h2></div><div class="export-row"><button data-export="csv" disabled>CSV</button><button data-export="html" disabled>HTML</button><button data-export="json" disabled>JSON</button></div></section>
+      <section class="standard-card"><div class="eyebrow">标准依据速览</div><strong>GB 45438—2025</strong><p>§5.2 图片显式标识<br>§6.1 文件元数据隐式标识<br>附录 E 七字段结构</p><strong>TC260-PG-20259A</strong><p>图片文件实践指南</p></section>
+    </aside>
+    <main class="main">
+      <div class="page-heading"><div><div class="eyebrow">COMPLIANCE WORKSPACE</div><h1>发布前，把每一处标识看清楚</h1><p>本地容器与像素规则做判定，OpenCSG 模型只做视觉定位和整改表达。</p></div><div class="budget-pill">批次硬预算 <strong id="budgetValue">¥5.00</strong></div></div>
+      <section class="kpi-grid" aria-label="批次指标">
+        <article><span>合格率</span><strong id="kpiPass">—</strong><small id="kpiPassSub">等待体检</small></article>
+        <article><span>隐式标识缺失 / 异常</span><strong id="kpiMetadata">—</strong><small>附录 E · §6.1</small></article>
+        <article><span>显式提示不规范</span><strong id="kpiVisual">—</strong><small>字高 ≥ 最短边 5%</small></article>
+        <article><span>重复标识</span><strong id="kpiDuplicate">—</strong><small>同一文件仅 1 份</small></article>
+        <article class="cost-card"><span>本批模型成本</span><strong id="kpiCost">¥0.0000</strong><small id="kpiTokens">0 Token</small></article>
+        <article><span>平均单图耗时</span><strong id="kpiTime">—</strong><small>含实际模型调用耗时</small></article>
+      </section>
+      <section class="results-section"><div class="results-toolbar"><div><h2>体检结果</h2><span id="resultCount">0 张素材</span></div><div class="filters" role="group" aria-label="筛选状态"><button class="active" data-filter="all">全部</button><button data-filter="fail">不通过</button><button data-filter="warn">警告</button><button data-filter="pass">通过</button></div></div>
+        <div id="emptyState" class="empty-state"><div class="empty-illustration"><span></span><span></span><span></span></div><h3>从一组真实场景开始</h3><p>载入 12 个精致样例，查看缺标、重复、字高边界与字段异常。</p><button id="emptySampleBtn" class="button secondary">载入典型样例</button></div>
+        <div id="resultGrid" class="result-grid"></div>
+      </section>
+      <footer>仅提供检查、补标与整改建议，不提供去除水印或清除标识能力。规则结果不替代法律意见。</footer>
+    </main>
+  </div>
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div><aside id="detailDrawer" class="detail-drawer" aria-label="图片体检详情" hidden><div class="drawer-header"><div><span class="eyebrow">INSPECTION DETAIL</span><h2 id="drawerTitle"></h2></div><button id="closeDrawer" class="close-button" aria-label="关闭">×</button></div><div id="drawerContent" class="drawer-content"></div></aside>
+  <dialog id="settingsDialog"><form method="dialog"><div class="dialog-heading"><h2>运行设置</h2><button class="close-button">×</button></div><label>多模态模型<input id="vlmModelText" readonly></label><label>文本模型<input id="textModelText" readonly></label><p>实时模式仅在服务端环境变量配置 <code>OPENCSG_API_KEY</code> 后可用。网页不收集、不持久保存密钥；模型与预算分别通过 <code>OPENCSG_VLM_MODEL</code>、<code>OPENCSG_TEXT_MODEL</code>、<code>MAX_BATCH_COST_CNY</code> 配置。</p><button class="button primary">知道了</button></form></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="client_inspector.js"></script><script src="demo_report.js"></script><script src="app.js"></script>
+</body>
+</html>

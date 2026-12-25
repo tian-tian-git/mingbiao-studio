@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sample-01",
+    "title": "合规标识｜右下 6% + TC260 XMP",
+    "scenario_desc": "显式提示位于右下角，字高为最短边 6%；内含一份 TC260 XMP 隐式标识。",
+    "filename": "sample_01.png"
+  },
+  {
+    "id": "sample-02",
+    "title": "双缺失｜无显式、无隐式",
+    "scenario_desc": "画面没有 AI 显式提示，文件也未写入隐式标识，用于观察整改建议。",
+    "filename": "sample_02.png"
+  },
+  {
+    "id": "sample-03",
+    "title": "字高不足｜仅为最短边 2%",
+    "scenario_desc": "右下角提示清晰可见，但文字高度只有约 22px，用于演示字高不足。",
+    "filename": "sample_03.png"
+  },
+  {
+    "id": "sample-04",
+    "title": "临界合规｜字高刚好 54px",
+    "scenario_desc": "1080px 最短边上的文字实际高度为 54px，对应 5% 合规边界。",
+    "filename": "sample_04.png"
+  },
+  {
+    "id": "sample-05",
+    "title": "文案缺项｜“AI绘图”",
+    "scenario_desc": "提示含 AI，但缺少“生成”或“合成”要素，用于演示显式文案核验。",
+    "filename": "sample_05.png"
+  },
+  {
+    "id": "sample-06",
+    "title": "位置异常｜提示居中",
+    "scenario_desc": "显式提示文案与字高充足，但位于画面中央而非边或角。",
+    "filename": "sample_06.png"
+  },
+  {
+    "id": "sample-07",
+    "title": "重复标识｜XMP + tEXt",
+    "scenario_desc": "同一份 AIGC 字段同时写入 XMP 与 tEXt，用于演示重复载体检测。",
+    "filename": "sample_07.png"
+  },
+  {
+    "id": "sample-08",
+    "title": "枚举异常｜Label = '0'",
+    "scenario_desc": "隐式标识的 Label 使用非法枚举值 0，用于演示附录 E 字段校验。",
+    "filename": "sample_08.png"
+  },
+  {
+    "id": "sample-09",
+    "title": "角色异常｜制作与传播不一致",
+    "scenario_desc": "producer 首次写入场景中，传播者与制作方字段故意不一致。",
+    "filename": "sample_09.png"
+  },
+  {
+    "id": "sample-10",
+    "title": "JPEG 合规｜EXIF UserComment",
+    "scenario_desc": "JPEG 使用 EXIF UserComment 保存合规外层 JSON，并保留完整画面提示。",
+    "filename": "sample_10.jpg"
+  },
+  {
+    "id": "sample-11",
+    "title": "XMP 共存｜保留 dc:title",
+    "scenario_desc": "XMP 同时含 dc:title、TC260 扩展属性与 AIGC，用于验证非破坏性写入。",
+    "filename": "sample_11.png"
+  },
+  {
+    "id": "sample-12",
+    "title": "编码提示｜tEXt 中文值",
+    "scenario_desc": "tEXt AIGC 字段含中文制作方名称，用于演示非 ASCII 编码兼容提示。",
+    "filename": "sample_12.png"
+  }
+]

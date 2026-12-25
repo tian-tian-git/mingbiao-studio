@@ -1,0 +1,22 @@
+{
+  "snapshot_kind": "task_verified_defaults_not_network_fetch",
+  "source": "TASK.md 已核实的 OpenCSG 网关参数",
+  "fetched_at": null,
+  "base_url": "https://opencsg.com/aigateway/v1",
+  "models": [
+    {
+      "id": "qwen3.7-plus",
+      "metadata": {
+        "task": "image-text-to-text",
+        "pricing": {"input_cny_per_million": 4.4, "output_cny_per_million": 17.6}
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "metadata": {
+        "pricing": {"input_cny_per_million": 1.1, "output_cny_per_million": 4.4}
+      }
+    }
+  ],
+  "note": "开发期间未访问公网。本文件只固化任务已核实参数；需要实时目录时，由用户显式运行 python tools/refresh_models.py 覆盖为网关响应。"
+}

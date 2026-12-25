@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.env
+.venv/
+screenshots/*.tmp
+
+# Excluded from public contest repo
+*.log
+TASK.md
+registration_brief_*.txt
+__pycache__/
+*.pyc
+.env
+.env.*
